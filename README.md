@@ -8,7 +8,7 @@ mid-sized companies and large or multinational organizations. The check reads pu
 
 ## What is in this plugin
 
-- `.mcp.json`: the address of AI One's hosted Free GEO Check server (remote MCP, no sign-in).
+- A connector to AI One's hosted Free GEO Check server (remote MCP, no sign-in).
 - `skills/free-geo-check/SKILL.md`: how Claude gathers the inputs, runs the check and explains it.
 - `commands/geo-check.md`: the `/geo-check <website>` shortcut.
 

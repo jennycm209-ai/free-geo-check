@@ -3,7 +3,7 @@
 Checks whether search engines and AI assistants can read the basics of an organization's website:
 who it is, what it offers, where it works and how to reach it. It works for local businesses,
 mid-sized companies and large or multinational organizations. The check reads public pages
-(up to 16, 24 or 32 depending on the organization's size), runs 69 fixed checks, and Claude explains the
+(up to 16, 24 or 32 depending on the organization's size), runs a fixed set of checks, and Claude explains the
 3 most important findings with their evidence, plus counts of the rest by area.
 
 ## What is in this plugin

@@ -5,7 +5,7 @@ description: Run the AI One Free GEO Check on a business or organization website
 
 # Free GEO Check
 
-The Free GEO Check reads a website's public pages and runs 69 fixed checks. They test whether search engines and AI assistants can tell:
+The Free GEO Check reads a website's public pages and runs a fixed set of checks. They test whether search engines and AI assistants can tell:
 
 - who the organization is;
 - what it offers;

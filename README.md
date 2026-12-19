@@ -41,7 +41,7 @@ computer.
 ## Privacy and support
 
 - How to use it: https://aioneinnovations.com/free-geo-check/
-- Privacy policy: https://aioneinnovations.com/privacy#free-geo-check
+- Privacy policy: https://aioneinnovations.com/privacy/#free-geo-check
 - Support: support@aioneinnovations.com
 - Website: https://aioneinnovations.com
 

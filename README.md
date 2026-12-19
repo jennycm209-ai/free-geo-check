@@ -9,8 +9,8 @@ mid-sized companies and large or multinational organizations. The check reads pu
 ## What is in this plugin
 
 - A connector to AI One's hosted Free GEO Check server (remote MCP, no sign-in).
-- `skills/free-geo-check/SKILL.md`: how Claude gathers the inputs, runs the check and explains it.
-- `commands/geo-check.md`: the `/geo-check <website>` shortcut.
+- A skill: how Claude gathers the inputs, runs the check and explains it.
+- A shortcut named geo-check.
 
 The checks run on AI One's server. This plugin contains no audit code.
 
@@ -22,8 +22,8 @@ full audit, which is not included.
 
 ## How to use it
 
-Ask Claude, for example, "Run a free GEO check on https://example.com for Example Bakery", or use
-`/geo-check https://example.com "Example Bakery" small`. Only check a website you own or are working
+Ask Claude, for example, "Run a free GEO check on https://example.com for Example Bakery", or use the
+geo-check shortcut and give the website, the organization name and its size. Only check a website you own or are working
 on with the owner's permission. The same website can be checked once every 10 minutes.
 
 ## What it sends and keeps
@@ -47,6 +47,6 @@ computer.
 
 ## License
 
-The files in this plugin are licensed under the Apache License 2.0 (see `LICENSE` and `NOTICE`).
+The files in this plugin are licensed under the Apache License 2.0 (see the license and notice files).
 The audit engine and the server the plugin connects to are not part of the plugin and are not covered
 by this license. "AI One" and the AI One logo are trademarks of AI ONE INNOVATIONS INC.

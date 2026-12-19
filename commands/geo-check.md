@@ -1,6 +1,6 @@
 ---
 description: Run the AI One Free GEO Check on a website
-argument-hint: <website> [organization name] [small|medium|large]
+argument-hint: website, organization name, size
 ---
 
 Run the Free GEO Check with the free-geo-check skill on the website given with this command. The details come in this order: website, organization name, size.

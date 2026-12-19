@@ -7,6 +7,7 @@
     "name": "AI ONE INNOVATIONS INC."
   },
   "homepage": "https://aioneinnovations.com/free-geo-check/",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://aioneinnovations.com/free-geo-check/",
   "supportUrl": "https://aioneinnovations.com/free-geo-check/#support",
   "license": "Apache-2.0",
